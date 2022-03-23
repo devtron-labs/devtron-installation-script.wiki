@@ -39,7 +39,7 @@
 Devtron is a web based CI/CD orchestrator for Kubernetes. It integrates various Open Source tools to provide AppOps, that also includes Security Scanning, GitOps, Access Control, Debugging and Observability.
 
 <br>
-<p align="center"><img src="./assets/readme-comic.png"></p>
+<p align="center"><img src="https://github.com/devtron-labs/devtron/blob/main/assets/readme-comic.png"></p>
 
 <h3><b>Devtron is built in a modular fashion. It consists of the below modules which can be installed independently.</b></h3>
 
@@ -150,7 +150,7 @@ Devtron is a No-Code CI/CD Orchestrator with a complete experience - providing y
 
 ## :tada: Features
 <br>
-<img src="./assets/preview.gif">
+<img src="https://github.com/devtron-labs/devtron/blob/main/assets/preview.gif">
 <br>
 
 <details>
@@ -201,7 +201,7 @@ Devtron is a No-Code CI/CD Orchestrator with a complete experience - providing y
 
 ## :globe_with_meridians: Architecture:
 <br>
-<p align="center"><img src="./assets/Architecture.jpg"></p>
+<p align="center"><img src="https://github.com/devtron-labs/devtron/blob/main/assets/Architecture.jpg"></p>
 
 ## :rocket: Getting Started
 
@@ -242,7 +242,7 @@ kubectl -n devtroncd get secret devtron-secret -o jsonpath='{.data.ACD_PASSWORD}
 
 Devtron is built on some of the most trusted and loved technologies
 <br>
-<p align="center"><img width="70%" height="70%" src="./assets/we-support.jpg"></p>
+<p align="center"><img width="70%" height="70%" src="https://github.com/devtron-labs/devtron/blob/main/assets/we-support.jpg"></p>
 
 # :video_camera: Videos
 

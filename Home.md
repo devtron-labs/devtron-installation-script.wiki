@@ -1,5 +1,5 @@
 
-<p align="center"><img width="333.333" height="260" src="./assets/devtron-logo-dark-light.png">
+<p align="center"><img width="333.333" height="260" src="https://github.com/devtron-labs/devtron/blob/main/assets/devtron-logo-dark-light.png">
 <h1 align= "center">No-Code CI/CD Orchestrator for Kubernetes</h1>
 </p>
 
